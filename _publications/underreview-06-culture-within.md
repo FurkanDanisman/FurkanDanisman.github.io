@@ -5,7 +5,7 @@ topics: 'stats'
 category: underreview
 order: 6
 citation: 'Arif, S., <b>Danisman, F.*</b>, Borah, A., Lee, H., Kong, D., Logeswaran, L., Lee, M., Jin, Z., &amp; Mihalcea, R. (2026).'
-venue: 'ACL Rolling Review (ARR)'
+venue: 'Reviewed through ACL Rolling Review; committed to COLING'
 paperurl: 'https://arxiv.org/abs/2610.27202'
 tldr: 'Opening up LLMs to find where “culture” actually lives inside them.'
 ---

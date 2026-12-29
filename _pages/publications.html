@@ -21,7 +21,7 @@ author_profile: true
 </div>
 
 {% assign pubs = site.publications | sort: 'order' %}
-{% assign sections = "manuscripts|Published|published;underreview|Under Review|under review;conferences|Other Peer-Reviewed Contributions|posters & presentations;talks|Talks|talks;workingpapers|Working Papers|working on it" | split: ";" %}
+{% assign sections = "manuscripts|Published|published;underreview|Under Review|under review;talks|Talks and Presentations|talks & presentations;workingpapers|Working Papers|working on it" | split: ";" %}
 
 {% for s in sections %}
   {% assign parts = s | split: "|" %}

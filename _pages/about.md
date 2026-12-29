@@ -29,6 +29,7 @@ I mainly work on causality and hope to win an [Ig Nobel Prize](https://en.wikipe
 ## Lately
 
 <ul class="news">
+  <li><span class="when">Dec 2026</span> Started as a <b>Statistical Analyst</b> at the <b>London Health Sciences Centre Research Institute</b>.</li>
   <li><span class="when">2026</span> Won an <b>NSERC Canada Graduate Research Scholarship</b>.</li>
   <li><span class="when">Nov 2026</span> Gave a guest lecture on <b>Tabular Prior-data Fitted Networks</b> in <b>STA2112: Statistical Learning</b>, a master's course at the University of Toronto.</li>
   <li><span class="when">Sep 2026</span> Started as a mentor for <b>STA492</b>, the undergraduate research seminar course at the University of Toronto, on a project on in-context manipulation for tabular foundation models.</li>
